@@ -21,7 +21,7 @@
                 "open_issues": 9,
                 "owner": "rclone",
                 "repo": "rclone-ui",
-                "stars": 2459,
+                "stars": 2464,
                 "topics": [
                   "backblaze-b2",
                   "cyberduck",
@@ -59,11 +59,11 @@
                 "id": 973502326,
                 "language": "TypeScript",
                 "license": "GPL-3.0",
-                "last_commit": "2026-11-28T13:40:41Z",
+                "last_commit": "2026-11-29T09:30:26Z",
                 "open_issues": 8,
                 "owner": "Zarestia-Dev",
                 "repo": "rclone-manager",
-                "stars": 1252,
+                "stars": 1254,
                 "topics": [
                   "angular",
                   "angular-material",
@@ -98,7 +98,7 @@
                 "open_issues": 11,
                 "owner": "liriliri",
                 "repo": "rem",
-                "stars": 661,
+                "stars": 662,
                 "topics": [
                   "electron",
                   "electron-app",
@@ -215,7 +215,7 @@
                 "open_issues": 202,
                 "owner": "newhinton",
                 "repo": "Round-Sync",
-                "stars": 2453,
+                "stars": 2454,
                 "topics": [
                   "android",
                   "app",
@@ -246,7 +246,7 @@
                 "open_issues": 145,
                 "owner": "x0b",
                 "repo": "rcx",
-                "stars": 2071,
+                "stars": 2073,
                 "topics": [
                   "android-app",
                   "android-application",
@@ -533,11 +533,11 @@
                 "id": 19205896,
                 "language": "Go",
                 "license": "BSD-2-Clause",
-                "last_commit": "2026-11-28T11:36:24Z",
-                "open_issues": 636,
+                "last_commit": "2026-11-29T14:45:53Z",
+                "open_issues": 637,
                 "owner": "restic",
                 "repo": "restic",
-                "stars": 37527,
+                "stars": 37554,
                 "topics": [
                   "backup",
                   "dedupe",
@@ -561,11 +561,11 @@
                 "id": 48299818,
                 "language": "Go",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-25T05:03:52Z",
-                "open_issues": 953,
+                "last_commit": "2026-11-29T12:23:19Z",
+                "open_issues": 959,
                 "owner": "kopia",
                 "repo": "kopia",
-                "stars": 14855,
+                "stars": 14905,
                 "topics": [
                   "backup",
                   "cloud",
@@ -1101,7 +1101,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T17:13:54.006Z",
+    "last_updated": "2026-11-29T17:13:56.394Z",
     "original_repository_info": {
       "archived": false,
       "description": "The awesome list for everything rclone.",
