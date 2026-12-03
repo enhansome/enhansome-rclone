@@ -34,7 +34,7 @@
 
 ## Official Resources
 
-* [Rclone](https://github.com/rclone/rclone) ⭐ 61,452 | 🐛 1,414 | 🌐 Go | 📅 2026-12-01 - The core command-line tool for syncing files to 70+ cloud storage providers.
+* [Rclone](https://github.com/rclone/rclone) ⭐ 61,485 | 🐛 1,424 | 🌐 Go | 📅 2026-12-02 - The core command-line tool for syncing files to 70+ cloud storage providers.
 * [Docs](https://rclone.org) - The official **`rclone`** docs.
 * [Forum](https://forum.rclone.org) - The official **`rclone`** forum.
 
@@ -42,8 +42,8 @@
 
 ### Desktop
 
-* [Rclone UI](https://github.com/rclone-ui/rclone-ui) ⭐ 2,485 | 🐛 9 | 🌐 Go | 📅 2026-11-26 - Cross-platform desktop GUI built with Rust for managing remotes and tasks.
-* [Rclone Manager](https://github.com/Zarestia-Dev/rclone-manager) ⭐ 1,260 | 🐛 10 | 🌐 TypeScript | 📅 2026-12-02 - Hobby cross-platform GUI built with Angular.
+* [Rclone UI](https://github.com/rclone-ui/rclone-ui) ⭐ 2,493 | 🐛 11 | 🌐 Go | 📅 2026-11-26 - Cross-platform desktop GUI built with Rust for managing remotes and tasks.
+* [Rclone Manager](https://github.com/Zarestia-Dev/rclone-manager) ⭐ 1,261 | 🐛 10 | 🌐 TypeScript | 📅 2026-12-03 - Hobby cross-platform GUI built with Angular.
 * [REM](https://github.com/liriliri/rem) ⭐ 663 | 🐛 11 | 🌐 TypeScript | 📅 2026-11-16 - Kawaii rclone client. Can be seen as an open source version of RcloneView.
 * [Rclone Shuttle](https://github.com/pieterdd/RcloneShuttle) ⭐ 157 | 🐛 3 | 🌐 Rust | 📅 2026-06-27 - GTK4-based graphical uploader for rclone. Simple drag-and-drop file transfers written in Rust.
 * [Rclone Navigator](https://github.com/Communist02/RcloneNavigator) ⭐ 8 | 🐛 2 | 🌐 Python | 📅 2026-10-25 - Desktop GUI for managing files in cloud storage. Supports Linux and Windows with features for browsing, uploading, downloading, mounting, and serving remotes.
@@ -58,7 +58,7 @@
 
 ### Mobile
 
-* [Round Sync](https://github.com/newhinton/Round-Sync) ⭐ 2,457 | 🐛 204 | 🌐 Java | 📅 2025-11-16 - Fork of RCX with Material 3 Design, task management, and enhanced features. Available on [F-Droid](https://f-droid.org/packages/de.felixnuesse.extract/) and [IzzyOnDroid](https://apt.izzysoft.de/fdroid/index/apk/de.felixnuesse.extract). [Website](https://roundsync.com/)
+* [Round Sync](https://github.com/newhinton/Round-Sync) ⭐ 2,458 | 🐛 205 | 🌐 Java | 📅 2025-11-16 - Fork of RCX with Material 3 Design, task management, and enhanced features. Available on [F-Droid](https://f-droid.org/packages/de.felixnuesse.extract/) and [IzzyOnDroid](https://apt.izzysoft.de/fdroid/index/apk/de.felixnuesse.extract). [Website](https://roundsync.com/)
 * [RCX (Rclone for Android)](https://github.com/x0b/rcx) ⭐ 2,077 | 🐛 145 | 🌐 Java | 📅 2023-11-26 - Full-featured Android file manager powered by rclone. Browse, upload, download, stream, and manage files on cloud remotes. Available on [F-Droid](https://f-droid.org/en/packages/io.github.x0b.rcx/) and Google Play.
 
 ### Terminal
@@ -83,8 +83,8 @@
 
 ### Backup Software with Rclone Support
 
-* [restic](https://github.com/restic/restic) ⭐ 37,615 | 🐛 646 | 🌐 Go | 📅 2026-12-01 - Secure deduplicating backup program. Can use rclone as backend to access many cloud storage services.
-* [Kopia](https://github.com/kopia/kopia) ⭐ 14,970 | 🐛 964 | 🌐 Go | 📅 2026-12-02 - Open-source backup tool for encrypted, deduplicated backups. Supports rclone as transport for additional cloud providers.
+* [restic](https://github.com/restic/restic) ⭐ 37,644 | 🐛 642 | 🌐 Go | 📅 2026-12-02 - Secure deduplicating backup program. Can use rclone as backend to access many cloud storage services.
+* [Kopia](https://github.com/kopia/kopia) ⭐ 14,994 | 🐛 958 | 🌐 Go | 📅 2026-12-02 - Open-source backup tool for encrypted, deduplicated backups. Supports rclone as transport for additional cloud providers.
 * [Rcloner](https://github.com/vifreefly/rcloner) ⭐ 9 | 🐛 0 | 🌐 Ruby | 📅 2021-02-24 - Ruby gem wrapping Duplicity and rclone for easy app backups with encryption.
 * [HashBackup](http://www.hashbackup.com/) - Efficient multi-threaded command-line backup for Linux/Unix. Can invoke rclone as transport for unsupported storage systems. **`Commercial`**
 
@@ -93,7 +93,7 @@
 ### JavaScript / TypeScript
 
 * [rclone](https://github.com/FWeinb/rclone-js) ⭐ 80 | 🐛 21 | 🌐 JavaScript | 📅 2023-12-21 - JavaScript implementation of rclone cryptography for the browser (filename encryption).
-* [rclone-sdk](https://github.com/rclone-ui/rclone-sdk?tab=readme-ov-file#-javascript--typescript) ⭐ 73 | 🐛 1 | 🌐 Rust | 📅 2026-11-11 - Typed SDK for browser and Node. Integrates with vanilla fetch, React Query, and SWR.
+* [rclone-sdk](https://github.com/rclone-ui/rclone-sdk?tab=readme-ov-file#-javascript--typescript) ⭐ 74 | 🐛 1 | 🌐 Rust | 📅 2026-11-11 - Typed SDK for browser and Node. Integrates with vanilla fetch, React Query, and SWR.
 * [@fyears/rclone-crypt](https://www.npmjs.com/package/@fyears/rclone-crypt) - Rclone's Crypt encryption algorithm implemented in TypeScript. Enables encrypting/decrypting compatible with rclone's crypt remote.
 
 ### Python
@@ -108,7 +108,7 @@
 
 ### Rust
 
-* [rclone-sdk](https://github.com/rclone-ui/rclone-sdk) ⭐ 73 | 🐛 1 | 🌐 Rust | 📅 2026-11-11 - Rust crate providing full client to rclone's RC REST API. Based on the [OpenAPI spec](https://github.com/rclone-ui/rclone-openapi) ⭐ 48 | 🐛 1 | 🌐 JavaScript | 📅 2026-11-11. Used internally by Rclone UI.
+* [rclone-sdk](https://github.com/rclone-ui/rclone-sdk) ⭐ 74 | 🐛 1 | 🌐 Rust | 📅 2026-11-11 - Rust crate providing full client to rclone's RC REST API. Based on the [OpenAPI spec](https://github.com/rclone-ui/rclone-openapi) ⭐ 48 | 🐛 1 | 🌐 JavaScript | 📅 2026-11-11. Used internally by Rclone UI.
 
 ### Go
 
@@ -149,7 +149,7 @@
 
 ## Forks and Alternate Builds
 
-* [Fclone](https://github.com/NyaMisty/fclone) ⭐ 77 | 🐛 12 | 🌐 Go | 📅 2023-09-12 - Continuously updated fork providing pre-built binaries and speedy updates.
+* [Fclone](https://github.com/NyaMisty/fclone) ⭐ 77 | 🐛 13 | 🌐 Go | 📅 2023-09-12 - Continuously updated fork providing pre-built binaries and speedy updates.
 
 ## Utilities and Miscellaneous
 
@@ -166,4 +166,4 @@ Contributions are welcome! Please read the [contribution guidelines](contributin
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-02._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-03._
